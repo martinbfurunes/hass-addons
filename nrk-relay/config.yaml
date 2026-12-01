@@ -1,5 +1,5 @@
 name: NRK Radio Relay
-version: "1.0.0"
+version: "1.1.0"
 slug: nrk_relay
 description: Re-serves live radio (NRK) as a clean MP3 for old DLNA players like the Denon CEOL piccolo.
 url: https://github.com/martinbfurunes/hass-addons/tree/main/nrk-relay
@@ -15,6 +15,22 @@ options:
   streams:
     - path: p1
       url: http://lyd.nrk.no/nrk_radio_p1_ostlandssendingen_mp3_h
+    - path: p2
+      url: http://lyd.nrk.no/nrk_radio_p2_mp3_h
+    - path: p3
+      url: http://lyd.nrk.no/nrk_radio_p3_mp3_h
+    - path: p13
+      url: http://lyd.nrk.no/nrk_radio_p13_mp3_h
+    - path: mp3
+      url: http://lyd.nrk.no/nrk_radio_mp3_mp3_h
+    - path: nyheter
+      url: http://lyd.nrk.no/nrk_radio_alltid_nyheter_mp3_h
+    - path: klassisk
+      url: http://lyd.nrk.no/nrk_radio_klassisk_mp3_h
+    - path: jazz
+      url: http://lyd.nrk.no/nrk_radio_jazz_mp3_h
+    - path: p1pluss
+      url: http://lyd.nrk.no/nrk_radio_p1pluss_mp3_h
 schema:
   port: port
   streams:
