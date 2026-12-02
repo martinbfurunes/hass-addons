@@ -1,5 +1,5 @@
 name: NRK Radio Relay
-version: "1.1.0"
+version: "1.2.0"
 slug: nrk_relay
 description: Re-serves live radio (NRK) as a clean MP3 for old DLNA players like the Denon CEOL piccolo.
 url: https://github.com/martinbfurunes/hass-addons/tree/main/nrk-relay
